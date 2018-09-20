@@ -7,10 +7,10 @@ This project started as a mission to simply clean and re-grease my original IGG 
 The first thing was to disassemble the entire printer, having already needed to replace the carriage assembly due to a broken ribbon cable I had some idea how this could be accomplished and started taking bits off until I ended up here:
 
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190158_zpsnxk1sp1i.jpg)
-http://i1186.photobucket.com/albums/z366/skintoss/20180410_190158_zpsnxk1sp1i.jpg
-
 
 Whilst inspecting the parts I found that the shaft supports had nearly all started to crack and in the case of the lower Z-axis actually fallen apart. This, unknown to me at the time, was the start of the Smoothieboard conversion!
+![](http://i1186.photobucket.com/albums/z366/skintoss/20171119_135913_zps6blngzui.jpg)
+
 
 The other thing I noticed and wanted to upgrade was the metal base, the original is only around 3mm thick with the sides held down with 2 or 2.5mm screws. I figured that with a thicker, heavier base and larger screws I could improve the stability of the whole printer.
 

@@ -4,6 +4,8 @@ The Fab was, to be very honest, always a pain to use and had very inconsistent r
 
 This project started as a mission to simply clean and re-grease my original IGG FabTotum after the building work finished as everything was covered in dust!
 
+**The Mechanical Upgrade**
+
 The first thing was to disassemble the entire printer, having already needed to replace the carriage assembly due to a broken ribbon cable I had some idea how this could be accomplished and started taking bits off until I ended up here:
 
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190158_zpsnxk1sp1i.jpg)
@@ -42,4 +44,25 @@ The closest I could source were these:
 [pot magnet](https://www.ebay.co.uk/itm/Magnet-Expert-9-5mm-dia-x-15mm-thick-Alnico-Deep-Pot-Magnet-c-w-M3-threaded-1-/263454281939?hash=item3d571950d3)
 They required the heated bed frame to be modified by making the hole they slot into larger, up to 10mm dia. This thankfully wasnt too tricky though and now they fit well.
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180423_082727_zpsfh6b3eru.jpg)
+
+**The Smoothieboard upgrade**
+
+If you are happy with the mechanics of your Fab then this is where the conversion from Totumduino & RaspPi with the ribbon cable to Smoothieboard with wires continues from.
+
+I had never managed to get a scan from my Fab that resembled anything like the original object, so loosing that function didnt bother me, likewise nor did the built in camera. The smoothieboard is capable of running a milling head as well as a print head (I dont know how yet but it apparently can) it is also built to accomodate a bed height/levelling sensor which, at the moment I am not employing due to manual bed levelling being perfectly ok.
+
+I did quite a lot of research at the time into control PCB options and Smootheboard seemed to be my best option, it may not be for everyone but it was the board of choice for me.
+
+After loosing the Totumduino/Pi and associated ribbon cable I needed to replace the X-axis end stops which were originally built into the ribbon and onto the carriage.
+I had a couple of endstops in my parts box from considering this upgrade earlier but now I HAD to use them so I got busy with a craft knife and the old, stripped out carriage.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180429_151050_zpswdracodz.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180429_151121_zpswfgqadhc.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180429_151146_zpskj0k8o7f.jpg)
+
+Once I had the end-stops in I needed something to trigger them, this isn't elegant but it does work!
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180429_151154_zps7zclx9zz.jpg)
+It is in the plans to eventually design new Parts for the X-axis rails which will encompass something for the endstop to strike.
+I wired the endstops to 2pin connectors taken from the old Totumduino and hot glued them in place.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180513_231223_zpsaaxsvcbn.jpg)
+
 

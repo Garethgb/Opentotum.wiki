@@ -12,7 +12,7 @@ Whilst inspecting the parts I found that the shaft supports had nearly all start
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20171119_135913_zps6blngzui.jpg)
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190049_zpshmwcxglw.jpg)
 
-The other thing I noticed and wanted to upgrade was the metal base, the original is only around 3mm thick with the sides held down with 2 or 2.5mm screws. I figured that with a thicker, heavier base and larger screws I could improve the stability of the whole printer.
+The other thing I noticed and wanted to upgrade was the metal base, the original is only around 5mm thick with the sides held down with 2 or 2.5mm screws. I figured that with a thicker, heavier base and larger screws I could improve the stability of the whole printer.
 
 **Original on top of new base.**
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_204000_zps6iibfnan.jpg)

@@ -10,10 +10,18 @@ The first thing was to disassemble the entire printer, having already needed to 
 
 Whilst inspecting the parts I found that the shaft supports had nearly all started to crack and in the case of the lower Z-axis actually fallen apart. This, unknown to me at the time, was the start of the Smoothieboard conversion!
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20171119_135913_zps6blngzui.jpg)
-
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190049_zpshmwcxglw.jpg)
 
 The other thing I noticed and wanted to upgrade was the metal base, the original is only around 3mm thick with the sides held down with 2 or 2.5mm screws. I figured that with a thicker, heavier base and larger screws I could improve the stability of the whole printer.
 
-The base was the first thing I had made by a fabricator locally, and I'm very happy with it. It's an 8mm thick aluminium plate with 5mm threaded holes to secure the sides with and provides a much more ridgid platform for the rest of the printer to mount to.
+**Original on top of new base.**
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_204000_zps6iibfnan.jpg)
 
-I looked around for rail mount replacements but came up short and concluded that they were especially made for FabTotum so I contacted them to try and order some. They were less than helpful, in the end it came down to them wanting me to send the printer back for them to rebuild it and replace the broken parts. Obviously by now this wouldnt be under warranty, they were estimating £800 for this plus postage 
+The base was the first thing I had made by a fabricator locally, and I'm very happy with it. It's an 8mm thick aluminium plate with 5mm threaded holes to secure the sides with and provides a much more ridgid platform for the rest of the printer to mount to.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_203859_zpsfiqunmme.jpg)
+
+I looked around for rail mount replacements but came up short and concluded that they were especially made for FabTotum so I contacted them to try and order some. They were less than helpful, in the end it came down to them wanting me to send the printer back for them to rebuild it and replace the broken parts. Obviously by now this wouldn't be under warranty, they were estimating £800 for this plus postage. If I wanted to upgrade to the latest ribbon cable, head, bed and Pcb's then it was £1500 plus postage.
+Needless to say I couldnt afford these costs and was therefor left with a dilemma. Either stump up the money to get my printer "upgraded" but be without it for however long the repairs and delivery took, give up and throw it in the bin, or find some other way to make the printer work.
+I opted for the third option and went to see my fabricator again. After a few weeks wait for the brass stock and then for the pieces to be machined I came home with these beauties!
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190130_zpsw4xgyjev.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190035_zpsweqr6emj.jpg)

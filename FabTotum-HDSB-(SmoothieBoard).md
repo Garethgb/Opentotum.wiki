@@ -85,14 +85,17 @@ The first thing I printed was a holder for the hotend, this was out of nylon, as
 The next thing was a mount to convert the original FAB Totumduino fixings to the new Smoothieboard.
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180603_131223_zpsne9fqenf.jpg)
 
-And after that it was various hotend mounting improvements to eventually include a part cooling fan (which the original FAB anly had as also a hotend cooling fan.
+And after that it was various hotend mounting improvements to eventually include a part cooling fan, which the original FAB only had as a doubled up hotend cooling fan which wasn't ideal.
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180912_180723_zpsuzuccfz0.jpg)
 
 At the moment the fan is only held in by friction, other wise known as a good fit! but I am planning on some kind of support for it in the future.
 
 I also took the opportunity to upgrade my extruder/feeder from the very hard to maintain FAB version to the awsome E3D Titan but if yours is ok then there is no need to do this.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180912_180731_zpsydy93l02.jpg)
 
-
+Files on Thingiverse:
+[Head mount](https://www.thingiverse.com/thing:3111591)
+[Smoothieboard mount](https://www.thingiverse.com/thing:3111599) this includes the config file required to run the Smoothieboard on a FABTotum. (A LOT of work went into getting this to work correctly!)
 
 
 

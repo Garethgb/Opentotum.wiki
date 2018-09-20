@@ -65,4 +65,45 @@ It is in the plans to eventually design new Parts for the X-axis rails which wil
 I wired the endstops to 2pin connectors taken from the old Totumduino and hot glued them in place.
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180513_231223_zpsaaxsvcbn.jpg)
 
+Once I had the endstops in place on all axis I fitted the Smoothieboard following the guide here:
+[Smoothieboard 3D printer](http://smoothieware.org/3d-printer-guide)
+
+There are a few holes in that guide and some adjustment needed regarding the wiring of the steppers for the Core-XY system in the FAB but overall it was very well put together. I cant remember all of the details as it was one hell of a learning curve and quite some time ago now but I do, after various versions, have a working firmware file available for the smoothieboard on a FAB.
+
+Wired to config & test the axis and feeder steppers only.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180513_231337_zpswyl8ymvo.jpg)
+
+After that was successful I needed to connect the new board to the old head. Seeing as the PCB in the original FAB head doubled up as the hot end mount, this was tricky to begin with. Basically I used anything I could to hold my new E3D hotend firmly, this ended up being some of the original mount along with bits of plastic to pack it out. 
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180529_212655_zps9h01x2g8.jpg) 
+The connections for this to the Smoothiboard were very simple thanks to the guide and I was very quickly able to read the temperature and heat the hot end. I should mention that I am currently using Pronterface to interact with the FAB, it is quite a basic software and I am planning to migrate to Octoprint as soon as I have a suitable LAN connection to the printer.
+
+The first thing I printed was a holder for the hotend, this was out of nylon, as I had some that I had never tried in the FAB and it was all I had!. It printed a dream for something that was basically a frankenstein held together with bits of plastic.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180529_220057_zpssw03fimb.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180529_221712_zpsrnntfjkb.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180529_221956_zps4srmikim.jpg)
+
+The next thing was a mount to convert the original FAB Totumduino fixings to the new Smoothieboard.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180603_131223_zpsne9fqenf.jpg)
+
+And after that it was various hotend mounting improvements to eventually include a part cooling fan (which the original FAB anly had as also a hotend cooling fan.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180912_180723_zpsuzuccfz0.jpg)
+
+At the moment the fan is only held in by friction, other wise known as a good fit! but I am planning on some kind of support for it in the future.
+
+I also took the opportunity to upgrade my extruder/feeder from the very hard to maintain FAB version to the awsome E3D Titan but if yours is ok then there is no need to do this.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

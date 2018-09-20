@@ -95,7 +95,10 @@ I also took the opportunity to upgrade my extruder/feeder from the very hard to 
 
 Files on Thingiverse:
 [Head mount](https://www.thingiverse.com/thing:3111591)
-[Smoothieboard mount](https://www.thingiverse.com/thing:3111599) this includes the config file required to run the Smoothieboard on a FABTotum. (A LOT of work went into getting this to work correctly!)
+
+[Smoothieboard mount](https://www.thingiverse.com/thing:3111599) 
+
+this includes the config file required to run the Smoothieboard on a FABTotum. (A LOT of work went into getting this to work correctly!)
 
 
 

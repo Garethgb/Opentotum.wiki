@@ -25,3 +25,21 @@ Needless to say I couldnt afford these costs and was therefor left with a dilemm
 I opted for the third option and went to see my fabricator again. After a few weeks wait for the brass stock and then for the pieces to be machined I came home with these beauties!
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190130_zpsw4xgyjev.jpg)
 ![](http://i1186.photobucket.com/albums/z366/skintoss/20180410_190035_zpsweqr6emj.jpg)
+
+The next few pictures are just of the stages of assembly, by now the printer had been apart and in a box for a good 5-6 months so remembering where all of the pieces went was a challenging task but I was helped by the CAD files still available on grabCAD
+[GrabCad FabTotum drawings](https://grabcad.com/library/fabtotum-2/files#!)
+
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180412_192035_zpsyxbmwyp5.jpg)
+New rubber feet, found on eBay
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180418_184107_zpsrynojgxq.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180418_184228_zps7iv6hgkq.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180418_190724_zpsobjij57l.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180418_192948_zpsdupr5nfq.jpg)
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180418_195105_zpssyr5gim7.jpg)
+
+Most of the build went well untill I came to the heated bed mounts, I wanted to improve them and avoid the adjustment changing by itself so added springs. The trouble came when trying to get the original magnets off of the cap head screws. They didnt come off easily and I managed to break them, this was a shame as they were actually very nice magnets and as I found out a rather unique size.
+The closest I could source were these:
+[pot magnet](https://www.ebay.co.uk/itm/Magnet-Expert-9-5mm-dia-x-15mm-thick-Alnico-Deep-Pot-Magnet-c-w-M3-threaded-1-/263454281939?hash=item3d571950d3)
+They required the heated bed frame to be modified by making the hole they slot into larger, up to 10mm dia. This thankfully wasnt too tricky though and now they fit well.
+![](http://i1186.photobucket.com/albums/z366/skintoss/20180423_082727_zpsfh6b3eru.jpg)
+

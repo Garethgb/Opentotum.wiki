@@ -5,7 +5,9 @@ The Fab was, to be very honest, always a pain to use and had very inconsistent r
 This project started as a mission to simply clean and re-grease my original IGG FabTotum after the building work finished as everything was covered in dust!
 
 The first thing was to disassemble the entire printer, having already needed to replace the carriage assembly due to a broken ribbon cable I had some idea how this could be accomplished and started taking bits off until I ended up here:
-![]([URL=http://s1186.photobucket.com/user/skintoss/media/20180410_190158_zpsnxk1sp1i.jpg.html][IMG]http://i1186.photobucket.com/albums/z366/skintoss/20180410_190158_zpsnxk1sp1i.jpg[/IMG][/URL])
+
+[URL=http://s1186.photobucket.com/user/skintoss/media/20180410_190158_zpsnxk1sp1i.jpg.html][IMG]http://i1186.photobucket.com/albums/z366/skintoss/20180410_190158_zpsnxk1sp1i.jpg[/IMG][/URL]
+
 
 Whilst inspecting the parts I found that the shaft supports had nearly all started to crack and in the case of the lower Z-axis actually fallen apart. This, unknown to me at the time, was the start of the Smoothieboard conversion!
 

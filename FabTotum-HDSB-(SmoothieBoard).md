@@ -100,8 +100,15 @@ Files on Thingiverse:
 
 this includes the config file required to run the Smoothieboard on a FABTotum. (A LOT of work went into getting this to work correctly!)
 
+I have probably forgotten somethings or can help more with others, you can always try here:
+[Unofficial FABtotum](https://plus.google.com/communities/114159915250929807732)
 
+or here:
+[FABtotum on Facebook](https://www.facebook.com/groups/1052715011528991/)
 
+for more help.
+
+Good Luck!
 
 
 
